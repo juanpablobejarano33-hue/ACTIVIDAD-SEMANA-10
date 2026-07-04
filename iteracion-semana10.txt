@@ -1,0 +1,21 @@
+¿Qué 2 tareas del backlog harías primero?
+
+Haría primero la tarea 2 (adjuntar fotos y ubicación GPS) y la tarea 3 (asignar responsables a cada incidencia).
+
+¿Por qué son las más importantes?
+
+Tarea 2 es la base de todo: sin evidencia clara (fotos + ubicación), el equipo pierde tiempo verificando datos y los reportes quedan débiles ante las autoridades. Es el insumo principal para actuar.
+
+Tarea 3 evita que los reportes queden en el aire. Asignar un responsable desde el inicio da claridad, compromiso y evita duplicidades o casos olvidados. Es el primer paso para que el backlog sea operativo y no solo una lista de deseos.
+
+Las otras tareas (alertas, resúmenes, recordatorios) son muy útiles, pero dependen de que primero tengamos reportes bien documentados y con dueño claro.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+
+Para mí, una tarea está terminada cuando cumple estos 3 criterios:
+
+Funciona en el entorno real (no solo en pruebas) y cumple lo que promete para el usuario.
+
+Fue validada por al menos un miembro del equipo que no la desarrolló (para evitar sesgos y asegurar que otro la entiende y la aprueba).
+
+Quedó documentada de forma sencilla en el registro del proyecto (por ejemplo, en el backlog con evidencia de su funcionamiento, capturas o un breve informe), para que cualquier otro pueda replicarlo o darle seguimiento.

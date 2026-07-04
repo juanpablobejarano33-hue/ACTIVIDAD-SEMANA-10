@@ -1,0 +1,9 @@
+Las metodologías ágiles, la automatización y canales como Telegram pueden transformar la organización comunitaria 
+al hacer visible el trabajo, mostrar prioridades claras y el estado de cada petición, 
+mientras que las iteraciones frecuentes permiten entregar resultados pequeños pero constantes, 
+evitando que la comunidad espere meses sin saber nada y ajustando el rumbo según la retroalimentación real de los 
+vecinos. La automatización con herramientas como n8n elimina tareas repetitivas (recordatorios, 
+clasificación de reportes, resúmenes), ahorra tiempo, reduce errores humanos y garantiza que ningún caso quede olvidado
+gracias a flujos de seguimiento constantes. Telegram, por su parte, es un canal rápido, gratuito y masivo 
+que llega al celular de todos, supera barreras tecnológicas y permite notificaciones instantáneas ante emergencias, 
+además de facilitar la coordinación en grupos organizados por temas. 

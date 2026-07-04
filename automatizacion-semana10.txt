@@ -1,0 +1,14 @@
+ ¿Qué información no debería enviarse por seguridad?
+Nunca deben enviarse por Telegram:
+
+- Nombres y apellidos completos del denunciante.
+- Cédula o número de identificación.
+- Dirección exacta (solo zona o barrio, sin número de casa).
+- Número de teléfono o correo electrónico del ciudadano.
+- Contraseñas, tokens de acceso o claves internas del sistema.
+- Descripciones detalladas que vinculen directamente a una persona (para evitar señalamientos o filtraciones).
+
+Mensaje: “Nuevo reporte recibido. Revisar sistema.” 
+Información que no debe enviarse: nombres completos, 
+documentos de identidad, direcciones, teléfonos, claves o 
+datos sensibles. 

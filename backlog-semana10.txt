@@ -1,0 +1,8 @@
+Como veedor comunitario, quiero recibir una notificación automática en mi celular cuando se registre 
+una queja grave para poder actuar rápidamente ante emergencias.
+
+Como ciudadano, quiero adjuntar fotos y ubicación GPS al reportar un problema para que el equipo de veeduría
+ubique el daño sin necesidad de ir al lugar.
+
+Como administrador de la plataforma, quiero programar recordatorios automáticos para los reportes que lleven más de 3 días sin actualización 
+para evitar que los casos se olviden o se venzan.
